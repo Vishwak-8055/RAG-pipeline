@@ -159,6 +159,18 @@ Never commit credentials or private environment files.
 - [ ] Observability and performance monitoring
 
 ---
+## Evidence-Aware Intelligence & Reliability
+
+### Proposed Adaptive Verification Layer
+
+- *Evidence scoring:* Evaluate retrieved documents for relevance, credibility and consistency.
+- *Adaptive retrieval:* Expand the search when available evidence is insufficient.
+- *Conflict detection:* Identify contradictory information across sources.
+- *Intelligent abstention:* Avoid generating unsupported answers when reliable evidence is unavailable.
+- *Source traceability:* Associate generated claims with supporting documents.
+- *Prompt injection defense:* Treat retrieved documents as untrusted data rather than executable instructions.
+
+This proposed architecture aims to improve factual reliability, transparency and trustworthiness in RAG applications. Implementation and benchmarking remain pending.
 
 ## 📊 Planned Evaluation Framework
 
