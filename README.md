@@ -100,6 +100,40 @@ RAG-pipeline/
 
 ---
 
+## Current Implementation
+
+The current pipeline provides deterministic text normalization, overlapping word-based chunking and lexical retrieval using cosine similarity. Results include the chunk index, source text and relevance score.
+
+### Local Retrieval Example
+
+```python
+from src.pipeline import retrieve_context
+
+results = retrieve_context(
+    "machine learning",
+    "Cooking recipes today machine learning models",
+    top_k=1,
+    chunk_size=3,
+    overlap=0,
+)
+print(results)
+```
+
+This retrieval example requires no cloud credentials or external model calls. Semantic embeddings, FAISS integration and generated answers remain planned capabilities.
+
+### Run Automated Tests
+
+```bash
+python -m pip install python-dotenv==1.0.1
+python -m compileall -q src tests
+python -m unittest discover -s tests -v
+```
+
+GitHub Actions runs reliability checks across Python 3.11, 3.12 and 3.13. Lexical retrieval currently depends on shared query and document terms and may miss semantically related passages without matching words.
+
+---
+
+
 ## 🚀 Development Setup
 
 ### Clone the repository
